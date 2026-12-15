@@ -1,16 +1,16 @@
-"""A technically true excuse for being late, version one.
+"""A technically true excuse for being late, version two.
 
-Premise cluster: the politeness trap. A name is called, the wrong
-person stands, and politeness turns a mix-up into a handover: by the
-time the mistake is sorted out, the drink has changed owners and the
-clock has kept moving.
+Premise cluster: the institution hijack. Security stops the narrator
+to check whether he belongs in the building, and the check itself
+recruits him: the person questioned about access ends up repairing
+the access system.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm late. The barista called \"Alex,\" I stood up, and by "
-    "the time we sorted it out I was holding Alex's oat latte."
+    "Sorry I'm late. Building security stopped me to ask if I worked "
+    "here, then asked me to fix the badge reader."
 )
 
 
