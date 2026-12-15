@@ -1,16 +1,16 @@
-"""A technically true excuse for being late, version two.
+"""A technically true excuse for being late, version three.
 
-Premise cluster: the institution hijack. Security stops the narrator
-to check whether he belongs in the building, and the check itself
-recruits him: the person questioned about access ends up repairing
-the access system.
+Premise cluster: the wrong room. The narrator was punctual, just in
+the neighbouring meeting, and eleven minutes of shared politeness
+kept everyone from saying so. The clock and the duration carry the
+proof that he really was somewhere on time.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm late. Building security stopped me to ask if I worked "
-    "here, then asked me to fix the badge reader."
+    "Sorry I'm late. I was in the 9 a.m. meeting next door for "
+    "eleven minutes before anyone admitted it wasn't mine."
 )
 
 
