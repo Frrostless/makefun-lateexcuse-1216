@@ -1,16 +1,16 @@
-"""A technically true excuse for being late, version three.
+"""A technically true excuse for being late, version four.
 
-Premise cluster: the wrong room. The narrator was punctual, just in
-the neighbouring meeting, and eleven minutes of shared politeness
-kept everyone from saying so. The clock and the duration carry the
-proof that he really was somewhere on time.
+Premise cluster: misplaced persistence. A good deed is repaid in
+kind and in full: helping someone across the street earns a guided
+trip back across it, so the kindness itself is the delay and the
+narrator ends exactly where he started, only later.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm late. I was in the 9 a.m. meeting next door for "
-    "eleven minutes before anyone admitted it wasn't mine."
+    "Sorry I'm late. I helped an old lady cross the street, and she "
+    "walked me back across to thank me properly."
 )
 
 
