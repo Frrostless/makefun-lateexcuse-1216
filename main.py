@@ -1,16 +1,17 @@
-"""A technically true excuse for being late, version four.
+"""A technically true excuse for being late, champion version.
 
-Premise cluster: misplaced persistence. A good deed is repaid in
-kind and in full: helping someone across the street earns a guided
-trip back across it, so the kindness itself is the delay and the
-narrator ends exactly where he started, only later.
+Premise cluster: the semantic literal. The shortcut really is
+shorter; it simply never promised to be faster. Two plain claims
+that both survive scrutiny, then the distinction between them
+delivered as the verdict, so the excuse is true in every word and
+still an admission.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm late. I helped an old lady cross the street, and she "
-    "walked me back across to thank me properly."
+    "Sorry I'm late. I took the shortcut. It is shorter. It is not "
+    "faster. Those are different promises."
 )
 
 
